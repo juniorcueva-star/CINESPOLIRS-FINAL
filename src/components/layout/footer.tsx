@@ -12,18 +12,14 @@ export function Footer() {
           <div className="flex items-center gap-2">
             <Film className="h-5 w-5 text-blue-600" />
 
-            <span className="font-semibold">
-              CineSpoilerS
-            </span>
+            <span className="font-semibold">CineSpoilerS</span>
           </div>
 
           <p className="text-center text-sm text-muted-foreground">
-            Discover movies, explore details and prepare for your next cinema experience.
+            Peliculas, favoritos y compras simuladas con data de TMDB.
           </p>
 
-          <p className="text-sm text-muted-foreground">
-            © 2026
-          </p>
+          <p className="text-sm text-muted-foreground">(c) 2026</p>
         </div>
       </div>
     </footer>

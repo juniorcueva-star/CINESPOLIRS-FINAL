@@ -4,17 +4,15 @@ const HeroSection = () => {
   return (
     <section className="py-24">
       <div className="mx-auto max-w-3xl text-center">
-        <span className="text-sm font-medium text-blue-600">
-          Cinema Experience
-        </span>
+        <span className="text-sm font-medium text-blue-600">CineSpoilerS</span>
 
         <h1 className="mt-4 text-5xl font-bold tracking-tight md:text-6xl">
-          Discover your next movie.
+          Encuentra tu proxima pelicula.
         </h1>
 
         <p className="mt-6 text-lg text-muted-foreground">
-          Browse movies, explore details and prepare
-          your next cinema experience with CineSpoilerS.
+          Explora peliculas de TMDB, guarda favoritas y simula una compra
+          para practicar un flujo completo de frontend.
         </p>
 
         <div className="mt-10">
@@ -34,7 +32,7 @@ const HeroSection = () => {
               hover:bg-blue-700
             "
           >
-            Explore Movies
+            Explorar peliculas
           </Link>
         </div>
       </div>
